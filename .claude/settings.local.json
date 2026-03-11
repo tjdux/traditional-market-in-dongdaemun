@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:www.data.go.kr)",
+      "WebFetch(domain:nominatim.openstreetmap.org)",
+      "Bash(curl -s -H \"User-Agent: TraditionalMarketMap/1.0\" \"https://nominatim.openstreetmap.org/search?q=%EC%9D%B4%EB%AC%B8%EC%A0%9C%EC%9D%BC%EC%8B%9C%EC%9E%A5+%EC%84%9C%EC%9A%B8&format=json&limit=1\")",
+      "Bash(curl -s -H \"User-Agent: TraditionalMarketMap/1.0\" \"https://nominatim.openstreetmap.org/search?q=%EA%B2%BD%EB%8F%99%EC%8B%9C%EC%9E%A5+%EC%84%9C%EC%9A%B8&format=json&limit=1\")",
+      "Bash(sleep 3 && curl -s -H \"User-Agent: TraditionalMarketMap/1.0\" \"https://nominatim.openstreetmap.org/search?q=%EC%84%9C%EC%9A%B8+%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC+%EC%9D%B4%EB%AC%B8%EB%8F%99+250-1&format=json&limit=1&countrycodes=kr\")",
+      "WebFetch(domain:www.ddm.go.kr)",
+      "Bash(cd \"C:/Users/assembly/Desktop/traditional-market-map\" && node -e \"\nconst fs = require\\('fs'\\);\nconst data = JSON.parse\\(fs.readFileSync\\('public/dongdaemun.geojson','utf8'\\)\\);\ndata.features.forEach\\(f => {\n  const name = f.properties.adm_nm;\n  const coords = f.geometry.coordinates;\n  const type = f.geometry.type;\n  // flatten to get all coord pairs\n  const flat = type === 'MultiPolygon' ? coords[0][0] : coords[0];\n  const lngs = flat.map\\(c=>c[0]\\), lats = flat.map\\(c=>c[1]\\);\n  console.log\\(name, '|', Math.min\\(...lngs\\).toFixed\\(5\\), Math.max\\(...lngs\\).toFixed\\(5\\), Math.min\\(...lats\\).toFixed\\(5\\), Math.max\\(...lats\\).toFixed\\(5\\)\\);\n}\\);\n\")"
+    ]
+  }
+}

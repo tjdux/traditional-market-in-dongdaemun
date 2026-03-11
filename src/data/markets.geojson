@@ -1,0 +1,280 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+127.062613965211,37.6044037275724]
+      },
+      "properties": {
+        "name": "이문제일시장",
+        "address": "서울 동대문구 이문로 200",
+        "type": "등록시장",
+        "shape": "건물형",
+        "area_sqm": 3392
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+127.06485279838,
+37.5949306733024]
+      },
+      "properties": {
+        "name": "이경시장",
+        "address": "서울 동대문구 외대역동로 76",
+        "type": "등록시장",
+        "shape": "건물형",
+        "area_sqm": 3033
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.065536684066, 37.595011564981]
+      },
+      "properties": {
+        "name": "이경재래시장",
+        "address": "서울특별시 동대문구 휘경동 149-29",
+        "type": "무등록시장",
+        "shape": "골목형",
+        "area_sqm": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.056010640964, 37.5891758798869]
+      },
+      "properties": {
+        "name": "회기역 골목형상점가",
+        "address": "서울 동대문구 회기로28길 12-3",
+        "type": "골목형상점가",
+        "shape": "골목형",
+        "area_sqm": 14204
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.051476114964, 37.5916387344182]
+      },
+      "properties": {
+        "name": "경희담길 골목형상점가",
+        "address": "서울 동대문구 경희대로1길 11",
+        "type": "골목형상점가",
+        "shape": "골목형",
+        "area_sqm": 7983
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.054979127858, 37.5909701503054]
+      },
+      "properties": {
+        "name": "회기시장",
+        "address": "서울 동대문구 회기로25길 11",
+        "type": "인정시장",
+        "shape": "골목형",
+        "area_sqm": 5921
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+127.04294389864664, 37.58056074541886]
+      },
+      "properties": {
+        "name": "청량리 전통시장",
+        "address": "서울특별시 동대문구 청량리동 821",
+        "type": "인정시장",
+        "shape": "골목형",
+        "area_sqm": 1066
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+127.0407417050374, 37.580133553972686]
+      },
+      "properties": {
+        "name": "청량리 종합시장",
+        "address": "서울특별시시 동대문구 홍릉로1길 68-3",
+        "type": "인정시장",
+        "shape": "골목형",
+        "area_sqm": 3086
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.04215668619288, 37.579862758985456]
+      },
+      "properties": {
+        "name": "청량리 청과물시장",
+        "address": "서울특별시 동대문구 왕산로33길 4",
+        "type": "인정시장",
+        "shape": "골목형",
+        "area_sqm": 7473
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+127.040486821521, 37.5829751051539]
+      },
+      "properties": {
+        "name": "청량 종합도매시장",
+        "address": "서울 동대문구 제기동 849",
+        "type": "인정시장",
+        "shape": "골목형",
+        "area_sqm": 1774
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates":  [
+127.0405672746422, 
+37.582061740483084]
+      },
+      "properties": {
+        "name": "청량리 농수산물시장",
+        "address": "서울 동대문구 제기동 854-1",
+        "type": "인정시장",
+        "shape": "골목형",
+        "area_sqm": 3613
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.03889884801, 37.5801083170932]
+      },
+      "properties": {
+        "name": "경동광성상가",
+        "address": "서울특별시 동대문구 고산자로38길 5",
+        "type": "인정시장",
+        "shape": "골목형",
+        "area_sqm": 7159
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.03945051847455, 37.57902577005016]
+      },
+      "properties": {
+        "name": "경동시장",
+        "address": "서울특별시 동대문구 고산자로36길 3",
+        "type": "등록시장",
+        "shape": "건물형",
+        "area_sqm": 22262
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+127.041471433146, 37.5798787691008]
+      },
+      "properties": {
+        "name": "동서시장",
+        "address": "서울특별시 동대문구 제기동 649",
+        "type": "등록시장",
+        "shape": "건물형",
+        "area_sqm": 2986
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.037060263663, 37.579107814309]
+      },
+      "properties": {
+        "name": "서울약령시장",
+        "address": "서울특별시 동대문구 약령중앙로 10",
+        "type": "인정시장",
+        "shape": "골목형",
+        "area_sqm": 119630
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.035084378436, 37.5881774561274]
+      },
+      "properties": {
+        "name": "제기동 고대앞마을 골목형상점가",
+        "address": "서울특별시 동대문구 안암로22길 6",
+        "type": "골목형상점가",
+        "shape": "골목형",
+        "area_sqm": 30487
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.02952, 37.57840360000001]
+      },
+      "properties": {
+        "name": "용두시장",
+        "address": "서울특별시시 동대문구 무학로37길 12",
+        "type": "등록시장",
+        "shape": "건물형",
+        "area_sqm": 2794
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.04052831174536, 37.57806134130174]
+      },
+      "properties": {
+        "name": "청량리 수산시장",
+        "address": "서울특별시 동대문구 고산자로34길 48-1 203호",
+        "type": "인정시장",
+        "shape": "골목형",
+        "area_sqm": 2774
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.025983682257, 37.575607436063]
+      },
+      "properties": {
+        "name": "신설동 들락거리 골목형상점가",
+        "address": "서울 동대문구 하정로3길 10",
+        "type": "골목형상점가",
+        "shape": "골목형",
+        "area_sqm": 61657
+      }
+    }
+  ]
+}
